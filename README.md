@@ -3,15 +3,15 @@
 A daily look at how prediction markets price the same events on different venues, built on [Kairos](https://kairos.trade)'s catalog of linked markets. Kairos finds the same market on Kalshi, Polymarket, Predict.fun and Hyperliquid; this repository checks every pair it lists and reports by [Prediction@Illinois](https://prediction-illinois.github.io)'s six market divisions: Elections & Politics, Sports, Crypto, Economics & Finance, Tech & Science, and Climate & Weather.
 
 <!-- report:start -->
-**Latest report: [2026-12-14](reports/latest.md)**: 4,505 of 5,263 Kairos pairs lined up across Kalshi, Polymarket, Predict.fun and Hyperliquid.
+**Latest report: [2026-12-15](reports/latest.md)**: 5,011 of 5,868 Kairos pairs lined up across Kalshi, Polymarket, Predict.fun and Hyperliquid.
 
 | Division | Pairs Kairos lists | Lined up | Edge after fees, confirmed | Median gap, last 24 h | Settled the same way, last 7 days |
 |---|---|---|---|---|---|
-| Elections & Politics | 885 | 490 | 0 of 235 | 0.5¢ (20 pairs) | 9 of 9 |
-| Sports | 1,706 | 1,530 | 1 of 670 | 1.0¢ (324 pairs) | 4,404 of 4,421 |
-| Crypto | 1,232 | 1,232 | 0 of 368 | 1.2¢ (39 pairs) | 5,127 of 5,849 |
-| Economics & Finance | 420 | 374 | 0 of 212 | 1.1¢ (27 pairs) | 234 of 244 |
-| Tech & Science | 693 | 691 | 0 of 213 | 1.4¢ (42 pairs) | 962 of 962 |
+| Elections & Politics | 883 | 490 | 0 of 236 | 0.7¢ (14 pairs) | 9 of 9 |
+| Sports | 2,125 | 1,848 | 3 of 1,014 | 1.0¢ (485 pairs) | 4,045 of 4,059 |
+| Crypto | 1,232 | 1,232 | 0 of 322 | 1.8¢ (37 pairs) | 5,128 of 5,834 |
+| Economics & Finance | 424 | 378 | 1 of 218 | 1.0¢ (24 pairs) | 220 of 232 |
+| Tech & Science | 877 | 875 | 3 of 234 | 3.0¢ (35 pairs) | 1,014 of 1,014 |
 | Climate & Weather | 0 | 0 | – | – | – |
 
 ![Pairs by division](reports/img/pairs-by-division.png)
