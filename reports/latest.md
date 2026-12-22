@@ -1,54 +1,54 @@
-# Kairos cross-venue report, 2026-12-21
+# Kairos cross-venue report, 2026-12-22
 
-Generated 2026-12-21 20:52 UTC from Kairos's catalog of linked markets, Market Data API and fee quotes, and Kalshi and Polymarket order books. Pairs are grouped into [Prediction@Illinois](https://prediction-illinois.github.io)'s six market divisions by Kairos's own categories.
+Generated 2026-12-22 18:49 UTC from Kairos's catalog of linked markets, Market Data API and fee quotes, and Kalshi and Polymarket order books. Pairs are grouped into [Prediction@Illinois](https://prediction-illinois.github.io)'s six market divisions by Kairos's own categories.
 
 ## Overview
 
 | Division | Pairs Kairos lists | Lined up | Edge after fees, confirmed | Median gap, last 24 h | Settled the same way, last 7 days |
 |---|---|---|---|---|---|
-| Elections & Politics | 878 | 485 | 0 of 247 | 0.3¢ (12 pairs) | 3 of 3 |
-| Sports | 1,099 | 865 | 1 of 447 | 1.0¢ (326 pairs) | 4,490 of 4,570 |
-| Crypto | 1,228 | 1,228 | 0 of 322 | 1.5¢ (29 pairs) | 4,923 of 5,619 |
-| Economics & Finance | 412 | 366 | 0 of 224 | 1.4¢ (23 pairs) | 194 of 200 |
-| Tech & Science | 681 | 679 | 0 of 226 | 2.0¢ (45 pairs) | 934 of 934 |
+| Elections & Politics | 876 | 485 | 0 of 248 | 0.4¢ (16 pairs) | 3 of 3 |
+| Sports | 1,089 | 860 | 1 of 553 | 1.0¢ (382 pairs) | 4,312 of 4,398 |
+| Crypto | 1,231 | 1,231 | 0 of 347 | 2.0¢ (26 pairs) | 5,101 of 5,850 |
+| Economics & Finance | 411 | 365 | 0 of 227 | 1.0¢ (19 pairs) | 206 of 212 |
+| Tech & Science | 682 | 680 | 0 of 228 | 2.0¢ (44 pairs) | 934 of 934 |
 | Climate & Weather | 0 | 0 | – | – | – |
 
-Another 311 pairs fall outside the six divisions (Culture 311, Entertainment 140, Science and Technology 1).
+Another 307 pairs fall outside the six divisions (Culture 307, Entertainment 140, Science and Technology 1).
 
 ## Pairs
 
-Kairos listed 4,609 matched pairs across 6 venue combinations; oracle3-extras lined up the outcomes of 3,793 (82%), 69 of them with a warning such as a postponed game.
+Kairos listed 4,596 matched pairs across 6 venue combinations; oracle3-extras lined up the outcomes of 3,787 (82%), 69 of them with a warning such as a postponed game.
 
 ![Pairs by division](img/pairs-by-division.png)
 
 | Division | Venues | Lined up |
 |---|---|---|
 | Elections & Politics | Polymarket–Predict.fun | 485 of 486 |
-| Elections & Politics | Kalshi–Polymarket | 0 of 203 |
-| Elections & Politics | Kalshi–Predict.fun | 0 of 189 |
-| Sports | Polymarket–Predict.fun | 470 of 470 |
-| Sports | Kalshi–Polymarket | 222 of 225 |
-| Sports | Kalshi–Predict.fun | 120 of 154 |
+| Elections & Politics | Kalshi–Polymarket | 0 of 202 |
+| Elections & Politics | Kalshi–Predict.fun | 0 of 188 |
+| Sports | Polymarket–Predict.fun | 416 of 416 |
+| Sports | Kalshi–Polymarket | 278 of 281 |
+| Sports | Kalshi–Predict.fun | 113 of 144 |
+| Sports | Kalshi–Hyperliquid | 0 of 84 |
 | Sports | Polymarket–Hyperliquid | 0 of 84 |
-| Sports | Kalshi–Hyperliquid | 0 of 83 |
-| Sports | Predict.fun–Hyperliquid | 53 of 83 |
-| Crypto | Polymarket–Predict.fun | 1,228 of 1,228 |
-| Economics & Finance | Polymarket–Predict.fun | 366 of 366 |
+| Sports | Predict.fun–Hyperliquid | 53 of 80 |
+| Crypto | Polymarket–Predict.fun | 1,231 of 1,231 |
+| Economics & Finance | Polymarket–Predict.fun | 365 of 365 |
 | Economics & Finance | Kalshi–Polymarket | 0 of 23 |
 | Economics & Finance | Kalshi–Predict.fun | 0 of 23 |
-| Tech & Science | Polymarket–Predict.fun | 679 of 679 |
+| Tech & Science | Polymarket–Predict.fun | 680 of 680 |
 | Tech & Science | Kalshi–Polymarket | 0 of 1 |
 | Tech & Science | Kalshi–Predict.fun | 0 of 1 |
-| Other | Polymarket–Predict.fun | 170 of 170 |
+| Other | Polymarket–Predict.fun | 166 of 166 |
 | Other | Kalshi–Polymarket | 0 of 74 |
 | Other | Kalshi–Predict.fun | 0 of 67 |
 
 | Not lined up | Pairs |
 |---|---|
-| not a sports market; questions not compared | 581 |
-| different dates | 168 |
-| could not confirm both markets ask about the same team | 32 |
-| could not line up the outcomes | 31 |
+| not a sports market; questions not compared | 579 |
+| different dates | 169 |
+| could not confirm both markets ask about the same team | 29 |
+| could not line up the outcomes | 28 |
 | different start times | 2 |
 | could not tell which outcome is the Kalshi YES outcome | 1 |
 | Polymarket market not found | 1 |
@@ -59,19 +59,19 @@ Each pair is priced on both venues and checked for a basket that pays more than 
 
 | Division | Priced on live books | Edge after fees | Left after the books | Priced from last trades | Edge on last trades | Checked with fee quotes | Confirmed |
 |---|---|---|---|---|---|---|---|
-| Elections & Politics | 0 | 0 | 0 | 247 | 187 | 12 | 0 |
-| Sports | 222 | 1 | 1 | 225 | 73 | 9 | 0 |
-| Crypto | 0 | 0 | 0 | 322 | 185 | 5 | 0 |
-| Economics & Finance | 0 | 0 | 0 | 224 | 161 | 12 | 0 |
-| Tech & Science | 0 | 0 | 0 | 226 | 183 | 5 | 0 |
-| Other | 0 | 0 | 0 | 43 | 36 | 7 | 1 |
+| Elections & Politics | 0 | 0 | 0 | 248 | 197 | 13 | 0 |
+| Sports | 278 | 2 | 1 | 275 | 66 | 8 | 0 |
+| Crypto | 0 | 0 | 0 | 347 | 185 | 5 | 0 |
+| Economics & Finance | 0 | 0 | 0 | 227 | 165 | 12 | 0 |
+| Tech & Science | 0 | 0 | 0 | 228 | 193 | 6 | 0 |
+| Other | 0 | 0 | 0 | 39 | 31 | 6 | 1 |
 
-Not priced: no Predict.fun trades yet 2,231; no live quotes for Hyperliquid yet 53.
+Not priced: no Predict.fun trades yet 2,089; no live quotes for Hyperliquid yet 53; polymarket market not found 3.
 
 | Division | Venues | Market A | Market B | Basket | Contracts | Net edge | Checked with | Closes |
 |---|---|---|---|---|---|---|---|---|
 | Other | Polymarket–Predict.fun | Will Inde Navarrette win Best Supporting Actress at the 99th Academy Awards? | Will Inde Navarrette win Best Actress at the 99th Academy Awards? | YES on A + NO on B | 100.0 | $2.1859 | Kairos fee quotes | 2027-07-01 |
-| Sports | Kalshi–Polymarket | Alexander Gschiel wins | M15 Antalya: Alexander Gschiel vs Luca Ugel | YES on A + NO on B | 0.63 | $0.0016 | order books | 2026-12-29 |
+| Sports | Kalshi–Polymarket | Miroslav Morozov wins | M15 Antalya: Miroslav Morozov vs Arda Azkara | NO on A + YES on B | 0.04 | $0.0001 | order books | 2026-12-30 |
 
 Net edge is for all the contracts together. It assumes every leg fills at the prices used, both markets settle the same way, and money tied up until settlement costs nothing, which matters for markets that close years from now. Closes is the earlier of the two markets' closing times.
 
@@ -85,54 +85,54 @@ For every pair, both venues' last trades in each hour of the last 24 hours, up t
 
 | Division | Pairs compared | Hours compared | Median gap | 90th percentile | Hours 2¢ or more apart |
 |---|---|---|---|---|---|
-| Elections & Politics | 12 | 41 | 0.3¢ | 1.7¢ | 10% |
-| Sports | 326 | 2,383 | 1.0¢ | 2.0¢ | 17% |
-| Crypto | 29 | 78 | 1.5¢ | 6.0¢ | 45% |
-| Economics & Finance | 23 | 52 | 1.4¢ | 4.8¢ | 40% |
-| Tech & Science | 45 | 66 | 2.0¢ | 5.0¢ | 61% |
-| Other | 3 | 15 | 0.1¢ | 1.5¢ | 7% |
+| Elections & Politics | 16 | 48 | 0.4¢ | 2.2¢ | 12% |
+| Sports | 382 | 2,068 | 1.0¢ | 2.0¢ | 17% |
+| Crypto | 26 | 68 | 2.0¢ | 6.8¢ | 57% |
+| Economics & Finance | 19 | 45 | 1.0¢ | 2.4¢ | 27% |
+| Tech & Science | 44 | 80 | 2.0¢ | 8.0¢ | 52% |
+| Other | 6 | 22 | 0.2¢ | 1.7¢ | 9% |
 
 | Division | Venues | Pairs compared | Median gap | 90th percentile |
 |---|---|---|---|---|
-| Elections & Politics | Polymarket–Predict.fun | 12 | 0.3¢ | 1.7¢ |
-| Sports | Kalshi–Polymarket | 136 | 1.0¢ | 2.0¢ |
-| Sports | Kalshi–Predict.fun | 49 | 1.0¢ | 2.0¢ |
-| Sports | Polymarket–Predict.fun | 104 | 0.9¢ | 1.0¢ |
-| Sports | Predict.fun–Hyperliquid | 37 | 0.6¢ | 1.4¢ |
-| Crypto | Polymarket–Predict.fun | 29 | 1.5¢ | 6.0¢ |
-| Economics & Finance | Polymarket–Predict.fun | 23 | 1.4¢ | 4.8¢ |
-| Tech & Science | Polymarket–Predict.fun | 45 | 2.0¢ | 5.0¢ |
-| Other | Polymarket–Predict.fun | 3 | 0.1¢ | 1.5¢ |
+| Elections & Politics | Polymarket–Predict.fun | 16 | 0.4¢ | 2.2¢ |
+| Sports | Kalshi–Polymarket | 160 | 1.0¢ | 2.0¢ |
+| Sports | Kalshi–Predict.fun | 62 | 1.0¢ | 2.0¢ |
+| Sports | Polymarket–Predict.fun | 122 | 1.0¢ | 2.0¢ |
+| Sports | Predict.fun–Hyperliquid | 38 | 0.7¢ | 1.4¢ |
+| Crypto | Polymarket–Predict.fun | 26 | 2.0¢ | 6.8¢ |
+| Economics & Finance | Polymarket–Predict.fun | 19 | 1.0¢ | 2.4¢ |
+| Tech & Science | Polymarket–Predict.fun | 44 | 2.0¢ | 8.0¢ |
+| Other | Polymarket–Predict.fun | 6 | 0.2¢ | 1.7¢ |
 
 | Most persistent gaps (at least 3 hours compared) | Division | Venues | Median gap | Hours |
 |---|---|---|---|---|
-| Will Revolut launch a USD stablecoin in 2026? | Crypto | Polymarket–Predict.fun | 8.8¢ | 3 |
-| Counter-Strike: Team buster vs Team Shadowkek (BO3) - BetBoom Streamers Battle Group B | Sports | Kalshi–Predict.fun | 6.0¢ | 4 |
-| M15 Antalya: Alexander Wagner vs Evangelos Kypriotis | Sports | Kalshi–Polymarket | 6.0¢ | 3 |
-| M15 Antalya: Aril Kayra Tuna vs Riccardo DI VITA | Sports | Kalshi–Polymarket | 6.0¢ | 3 |
-| Ethereum Up or Down on December 22? | Crypto | Polymarket–Predict.fun | 5.0¢ | 5 |
-| Jensen Huang announced resignation or removal again by March 31, 2027? | Economics & Finance | Polymarket–Predict.fun | 3.0¢ | 4 |
-| Will Variational launch a token by December 31, 2026? | Crypto | Polymarket–Predict.fun | 2.6¢ | 12 |
-| Will Anthropic have a #1 AI model by December 31, 2026? | Economics & Finance | Polymarket–Predict.fun | 2.6¢ | 8 |
+| Counter-Strike: Team Solo vs Team Aunkere (BO3) - BetBoom Streamers Battle Playoffs | Sports | Kalshi–Predict.fun | 6.0¢ | 3 |
+| Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A | Sports | Polymarket–Predict.fun | 5.0¢ | 7 |
+| Will Bitcoin dip to $40,000 in December? | Crypto | Polymarket–Predict.fun | 4.1¢ | 3 |
+| Base FDV above $1B one day after launch? | Crypto | Polymarket–Predict.fun | 3.4¢ | 3 |
+| Will Variational launch a token by December 31, 2026? | Crypto | Polymarket–Predict.fun | 3.1¢ | 13 |
+| Will Anthropic have a #1 AI model by December 31, 2026? | Economics & Finance | Polymarket–Predict.fun | 2.4¢ | 5 |
+| Will OpenAI have the best AI model at the end of December 2026? | Tech & Science | Polymarket–Predict.fun | 2.3¢ | 6 |
+| Counter-Strike: Team Solo vs Team Aunkere (BO3) - BetBoom Streamers Battle Playoffs | Sports | Kalshi–Polymarket | 2.0¢ | 4 |
 
 ## Sports around game time
 
-Games that started 6 to 30 hours ago: 320 of 474 pairs traded on both venues in the same minute, 19,386 minutes in all. The median gap between the two last trades was 1.0¢ and the 90th percentile 2.3¢; before the start the 90th percentile was 1.0¢.
+Games that started 6 to 30 hours ago: 246 of 393 pairs traded on both venues in the same minute, 13,326 minutes in all. The median gap between the two last trades was 1.0¢ and the 90th percentile 3.0¢; before the start the 90th percentile was 2.0¢.
 
 ![Gap around game time](img/gap-by-minute.png)
 
 | Venues | Pairs compared | Minutes | Median gap | 90th percentile |
 |---|---|---|---|---|
-| Kalshi–Polymarket | 124 | 12,110 | 1.0¢ | 2.0¢ |
-| Polymarket–Predict.fun | 196 | 7,276 | 1.0¢ | 3.0¢ |
+| Kalshi–Polymarket | 101 | 8,578 | 1.0¢ | 3.0¢ |
+| Polymarket–Predict.fun | 145 | 4,748 | 1.0¢ | 4.0¢ |
 
 | Most persistent gaps (at least 10 minutes compared) | Venues | Median gap | Largest | Minutes |
 |---|---|---|---|---|
-| Counter-Strike: LA FALCONETA vs PAPAGAIO - Map 2 Winner | Polymarket–Predict.fun | 6.0¢ | 27¢ | 12 |
-| Counter-Strike: Falcons Force vs TTG Esports - Map 1 Winner | Polymarket–Predict.fun | 4.0¢ | 18¢ | 23 |
+| Dota 2: Eclipse vs V - Game 1 Winner | Polymarket–Predict.fun | 7.5¢ | 17¢ | 23 |
+| Dota 2: Troll Division vs V - Game 1 Winner | Polymarket–Predict.fun | 6.0¢ | 17¢ | 13 |
+| Valorant: Eternal Fire vs Pcific Esports - Map 1 Winner | Polymarket–Predict.fun | 5.1¢ | 30¢ | 33 |
 | Dota 2: Stariy Bog Club vs Recrent Club (BO3) - Winline Star Series Group A | Polymarket–Predict.fun | 4.0¢ | 22¢ | 13 |
-| Counter-Strike: Fortress vs ENCELADE - Map 1 Winner | Polymarket–Predict.fun | 3.9¢ | 23¢ | 25 |
-| Dota 2: gpk Team vs Avice Team - Game 2 Winner | Polymarket–Predict.fun | 3.1¢ | 30¢ | 14 |
+| Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit Seed Stage Group A | Polymarket–Predict.fun | 4.0¢ | 9.0¢ | 42 |
 
 These are trade prices up to a minute apart, not quotes: a gap shows the venues disagreeing, not an arbitrage that could have been executed.
 
@@ -142,39 +142,39 @@ These are trade prices up to a minute apart, not quotes: a gap shows the venues 
 
 | Division | Venue | Markets sampled | Traded in the last 24 h | Median 24 h volume of those |
 |---|---|---|---|---|
-| Elections & Politics | Polymarket | 40 | 21 of 40 | $113 |
-| Elections & Politics | Predict.fun | 40 | 2 of 40 | $12,510 |
-| Sports | Kalshi | 20 | 15 of 20 | $144 |
-| Sports | Polymarket | 34 | 21 of 34 | $306 |
-| Sports | Predict.fun | 25 | 12 of 25 | $816 |
-| Sports | Hyperliquid | 1 | 1 of 1 | $5,584 |
-| Crypto | Polymarket | 40 | 6 of 40 | $777 |
-| Crypto | Predict.fun | 40 | 6 of 40 | $44.21 |
-| Economics & Finance | Polymarket | 40 | 18 of 40 | $81.39 |
-| Economics & Finance | Predict.fun | 40 | 3 of 40 | $44.09 |
-| Tech & Science | Polymarket | 40 | 24 of 40 | $528 |
-| Tech & Science | Predict.fun | 40 | 3 of 40 | $10.05 |
-| Other | Polymarket | 40 | 17 of 40 | $615 |
-| Other | Predict.fun | 40 | 2 of 40 | $44.46 |
+| Elections & Politics | Polymarket | 40 | 23 of 40 | $230 |
+| Elections & Politics | Predict.fun | 40 | 1 of 40 | $447 |
+| Sports | Kalshi | 23 | 20 of 23 | $1,996 |
+| Sports | Polymarket | 30 | 23 of 30 | $515 |
+| Sports | Predict.fun | 25 | 14 of 25 | $292 |
+| Sports | Hyperliquid | 2 | 2 of 2 | $5,636 |
+| Crypto | Polymarket | 40 | 5 of 40 | $304 |
+| Crypto | Predict.fun | 40 | 4 of 40 | $129 |
+| Economics & Finance | Polymarket | 40 | 14 of 40 | $19.98 |
+| Economics & Finance | Predict.fun | 40 | 5 of 40 | $43.43 |
+| Tech & Science | Polymarket | 40 | 31 of 40 | $426 |
+| Tech & Science | Predict.fun | 40 | 5 of 40 | $23.27 |
+| Other | Polymarket | 40 | 24 of 40 | $172 |
+| Other | Predict.fun | 40 | 0 of 40 | – |
 
 ## Settlement
 
-Events that started in the last seven days: 11,328 pairs have settled on both venues and 10,546 settled the same way (93%); 112 are still settling or have no result from Kairos.
+Events that started in the last seven days: 11,420 pairs have settled on both venues and 10,579 settled the same way (93%); 106 are still settling or have no result from Kairos.
 
 | Division | Settled on both venues | Same way | Still settling |
 |---|---|---|---|
 | Elections & Politics | 3 | 3 | 0 |
-| Sports | 4,570 | 4,490 | 13 |
-| Crypto | 5,619 | 4,923 | 0 |
-| Economics & Finance | 200 | 194 | 0 |
+| Sports | 4,398 | 4,312 | 18 |
+| Crypto | 5,850 | 5,101 | 0 |
+| Economics & Finance | 212 | 206 | 0 |
 | Tech & Science | 934 | 934 | 88 |
-| Other | 2 | 2 | 11 |
+| Other | 23 | 23 | 0 |
 
 | Venue | Markets looked up | Resolved |
 |---|---|---|
-| Kalshi | 1,995 | 1,995 |
-| Polymarket | 10,842 | 10,731 |
-| Predict.fun | 10,042 | 9,933 |
+| Kalshi | 1,885 | 1,884 |
+| Polymarket | 10,956 | 10,852 |
+| Predict.fun | 10,210 | 10,110 |
 | Hyperliquid | 1 | 0 |
 
 | Market A | Market B | Venues | A first outcome paid | B first outcome paid |
@@ -183,23 +183,23 @@ Events that started in the last seven days: 11,328 pairs have settled on both ve
 | Oleksii Krutykh wins | Hersonissos 5: Oleksii Krutykh vs Alexander Vasilev | kalshi + predictfun | 0.78 | 0.5 |
 | Nicolas Jarry wins | Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves | kalshi + predictfun | 0.54 | 0.5 |
 | Rise Esports wins | Counter-Strike: Rise Esports vs TravaMonaco (BO3) - CCT Europe Contenders #12 Playoffs | kalshi + predictfun | 0.3 | 0.5 |
-| Gold Up or Down - December 14, 10:15PM-10:30PM ET | Gold Up or Down - December 14, 10:15PM-10:30PM ET | polymarket + predictfun | 0.0 | 1.0 |
-| Ethereum Up or Down - December 14, 3:50PM-3:55PM ET | Ethereum Up or Down - December 14, 3:50PM-3:55PM ET | polymarket + predictfun | 1.0 | 0.0 |
-| Bitcoin Up or Down - December 14, 4:10PM-4:15PM ET | Bitcoin Up or Down - December 14, 4:10PM-4:15PM ET | polymarket + predictfun | 1.0 | 0.0 |
-| BNB Up or Down - December 14, 4:10PM-4:15PM ET | BNB Up or Down - December 14, 4:10PM-4:15PM ET | polymarket + predictfun | 1.0 | 0.0 |
-| Bitcoin Up or Down - December 14, 4:15PM-4:20PM ET | Bitcoin Up or Down - December 14, 4:15PM-4:20PM ET | polymarket + predictfun | 1.0 | 0.0 |
-| Ethereum Up or Down - December 14, 4:15PM-4:30PM ET | Ethereum Up or Down - December 14, 4:15PM-4:30PM ET | polymarket + predictfun | 0.0 | 1.0 |
+| Valorant: Pcific Esports vs Fire Flux Esports - Map 4 Winner | Valorant: Pcific Esports vs Fire Flux Esports - Map 4 Winner | polymarket + predictfun | 0.57 | 0.5 |
+| Honor of Kings: FPT Polytechnic vs ONE Team - Game 4 Winner | Honor of Kings: FPT Polytechnic vs ONE Team - Game 4 Winner | polymarket + predictfun | 0.67 | 0.5 |
+| Gold Up or Down - December 15, 8:30PM-8:45PM ET | Gold Up or Down - December 15, 8:30PM-8:45PM ET | polymarket + predictfun | 0.0 | 1.0 |
+| Ethereum Up or Down - December 15, 1:45PM-1:50PM ET | Ethereum Up or Down - December 15, 1:45PM-1:50PM ET | polymarket + predictfun | 0.0 | 1.0 |
+| Bitcoin Up or Down - December 15, 1:45PM-1:50PM ET | Bitcoin Up or Down - December 15, 1:45PM-1:50PM ET | polymarket + predictfun | 0.0 | 1.0 |
+| BNB Up or Down - December 15, 1:45PM-1:50PM ET | BNB Up or Down - December 15, 1:45PM-1:50PM ET | polymarket + predictfun | 0.0 | 1.0 |
 
 ## Notes for Kairos
 
 - No matched pairs in Climate & Weather.
-- Every Hyperliquid pair (250) is Sports.
-- 809 pairs carry a different category on each side (165 of them point to different divisions); for example "US national Bitcoin reserve before 2027?" is Politics on Polymarket and Crypto on Predict.fun; "Will the 10-year Treasury yield dip below 3.5% before 2027?" is Politics on Polymarket and Finance on Predict.fun; "Will Bloomberg IPO by December 31, 2026?" is Tech on Polymarket and Finance on Predict.fun.
-- 84 Polymarket–Hyperliquid pairs are matched across different dates; for example "English Premier League Matchday 16: Chelsea v Aston Villa: Chelsea" and "Will Chelsea FC win on 2026-12-21?" (Polymarket 2026-12-21, Hyperliquid 2027-03-21).
-- 83 Kalshi–Hyperliquid pairs are matched across different dates; for example "English Premier League Matchday 16: Chelsea v Aston Villa: Chelsea" and "Chelsea wins" (Kalshi 2026-12-21, Hyperliquid 2027-03-21).
-- 2 Kalshi–Polymarket pairs are matched across different start times; for example "Stray Team wins" and "Dota 2: Stray Team vs gpk Team (BO3) - 1win Streamers League #4 Playoffs" (Kalshi 2026-12-21 13:00Z, Polymarket 2026-12-21 17:40Z).
-- 646 more pairs could not be confirmed automatically and were left out (see "Not lined up" above).
-- 2,231 of 3,571 pairs with a Predict.fun side have no Predict.fun trades yet (no mark), so they cannot be priced.
+- Every Hyperliquid pair (248) is Sports.
+- 799 pairs carry a different category on each side (165 of them point to different divisions); for example "US national Bitcoin reserve before 2027?" is Politics on Polymarket and Crypto on Predict.fun; "Will the 10-year Treasury yield dip below 3.5% before 2027?" is Politics on Polymarket and Finance on Predict.fun; "Will Bloomberg IPO by December 31, 2026?" is Tech on Polymarket and Finance on Predict.fun.
+- 84 Kalshi–Hyperliquid pairs are matched across different dates; for example "NBA Regular Season: Oklahoma City Thunder v Detroit Pistons" and "Detroit wins" (Kalshi 2026-12-22, Hyperliquid 2027-03-22).
+- 84 Polymarket–Hyperliquid pairs are matched across different dates; for example "NBA Regular Season: Oklahoma City Thunder v Detroit Pistons" and "Pistons vs. Thunder" (Polymarket 2026-12-22, Hyperliquid 2027-03-22).
+- 2 Kalshi–Polymarket pairs are matched across different start times; for example "GPK Club wins" and "Dota 2: GPK Club vs Stariy Bog Club (BO3) - Winline Star Series Group A" (Kalshi 2026-12-21 16:00Z, Polymarket 2026-12-23 16:00Z).
+- 638 more pairs could not be confirmed automatically and were left out (see "Not lined up" above).
+- 2,089 of 3,509 pairs with a Predict.fun side have no Predict.fun trades yet (no mark), so they cannot be priced.
 - No resolutions came back for Hyperliquid (1 markets whose events started 6 hours to 7 days before the report).
 
 ## Method

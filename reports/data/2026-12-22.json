@@ -1,0 +1,1334 @@
+{
+  "generated_at": "2026-12-22T18:49:56+00:00",
+  "catalog": {
+    "catalog_version": "",
+    "fetched_at": "2026-12-22T18:50:40+00:00",
+    "pairs": 4596,
+    "pairs_by_venues": {
+      "polymarket + predictfun": 3344,
+      "kalshi + polymarket": 581,
+      "kalshi + predictfun": 423,
+      "hyperliquid + kalshi": 84,
+      "hyperliquid + polymarket": 84,
+      "hyperliquid + predictfun": 80
+    },
+    "considered": 4596,
+    "kalshi_polymarket": 581,
+    "aligned": 3787,
+    "aligned_by_venues": {
+      "polymarket + predictfun": 3343,
+      "kalshi + polymarket": 278,
+      "kalshi + predictfun": 113,
+      "predictfun + hyperliquid": 53
+    },
+    "same_event": 3744,
+    "complement": 43,
+    "with_warnings": 69,
+    "rejected": {
+      "not a sports market; questions not compared": 579,
+      "different dates": 169,
+      "could not confirm both markets ask about the same team": 29,
+      "could not line up the outcomes": 28,
+      "different start times": 2,
+      "could not tell which outcome is the Kalshi YES outcome": 1,
+      "Polymarket market not found": 1
+    }
+  },
+  "divisions": {
+    "elections": {
+      "name": "Elections & Politics",
+      "listed": 876,
+      "aligned": 485,
+      "by_venues": {
+        "Polymarket\u2013Predict.fun": {
+          "listed": 486,
+          "aligned": 485
+        },
+        "Kalshi\u2013Polymarket": {
+          "listed": 202,
+          "aligned": 0
+        },
+        "Kalshi\u2013Predict.fun": {
+          "listed": 188,
+          "aligned": 0
+        }
+      },
+      "rejected": {
+        "not a sports market; questions not compared": 390,
+        "could not line up the outcomes": 1
+      },
+      "live": {
+        "pairs": 485,
+        "live_quotes": 0,
+        "live_break_before_fees": 0,
+        "live_edge_after_fees": 0,
+        "live_edge_after_books": 0,
+        "last_trade_prices": 248,
+        "last_trade_edge_after_fees": 197,
+        "fee_quotes_checked": 13,
+        "fee_quote_edge": 0,
+        "not_priced": {
+          "no Predict.fun trades yet": 237
+        }
+      },
+      "recent": {
+        "pairs": 485,
+        "pairs_with_overlap": 16,
+        "minutes": 48,
+        "median_abs_gap": 0.0044,
+        "p90_abs_gap": 0.022,
+        "max_abs_gap": 0.041,
+        "share_wide": 0.125,
+        "by_venues": {
+          "Polymarket\u2013Predict.fun": {
+            "pairs": 485,
+            "pairs_with_overlap": 16,
+            "minutes": 48,
+            "median_abs_gap": 0.0044,
+            "p90_abs_gap": 0.022,
+            "max_abs_gap": 0.041,
+            "share_wide": 0.125
+          }
+        },
+        "widest": [
+          {
+            "relation_id": "kairos:polymarket:679018:predictfun:935578",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Marine Le Pen win the 2027 French presidential election?",
+            "market_b": "Will Marine Le Pen win the 2027 French presidential election?",
+            "start": null,
+            "minutes": 3,
+            "median_abs_gap": 0.011,
+            "p90_abs_gap": 0.012,
+            "max_abs_gap": 0.012,
+            "share_wide": 0.0,
+            "problem": null,
+            "division": "Elections & Politics"
+          },
+          {
+            "relation_id": "kairos:polymarket:1105744:predictfun:935755",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+            "market_b": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+            "start": null,
+            "minutes": 11,
+            "median_abs_gap": 0.0044,
+            "p90_abs_gap": 0.009,
+            "max_abs_gap": 0.012,
+            "share_wide": 0.0,
+            "problem": null,
+            "division": "Elections & Politics"
+          },
+          {
+            "relation_id": "kairos:polymarket:1105742:predictfun:935753",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+            "market_b": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+            "start": null,
+            "minutes": 12,
+            "median_abs_gap": 0.004,
+            "p90_abs_gap": 0.009,
+            "max_abs_gap": 0.0095,
+            "share_wide": 0.0,
+            "problem": null,
+            "division": "Elections & Politics"
+          }
+        ]
+      },
+      "activity": {
+        "pairs": 40,
+        "venues": {
+          "Polymarket": {
+            "markets": 40,
+            "traded": 23,
+            "median_volume_usd": 230.46,
+            "volume_usd": 283635.12
+          },
+          "Predict.fun": {
+            "markets": 40,
+            "traded": 1,
+            "median_volume_usd": 447.06,
+            "volume_usd": 447.06
+          }
+        }
+      },
+      "settlement": {
+        "checked": 3,
+        "settled": 3,
+        "pending": 0,
+        "agree": 3,
+        "disagree": 0,
+        "agreement_rate": 1.0
+      }
+    },
+    "sports": {
+      "name": "Sports",
+      "listed": 1089,
+      "aligned": 860,
+      "by_venues": {
+        "Polymarket\u2013Predict.fun": {
+          "listed": 416,
+          "aligned": 416
+        },
+        "Kalshi\u2013Polymarket": {
+          "listed": 281,
+          "aligned": 278
+        },
+        "Kalshi\u2013Predict.fun": {
+          "listed": 144,
+          "aligned": 113
+        },
+        "Kalshi\u2013Hyperliquid": {
+          "listed": 84,
+          "aligned": 0
+        },
+        "Polymarket\u2013Hyperliquid": {
+          "listed": 84,
+          "aligned": 0
+        },
+        "Predict.fun\u2013Hyperliquid": {
+          "listed": 80,
+          "aligned": 53
+        }
+      },
+      "rejected": {
+        "different dates": 169,
+        "could not confirm both markets ask about the same team": 29,
+        "could not line up the outcomes": 27,
+        "different start times": 2,
+        "could not tell which outcome is the Kalshi YES outcome": 1,
+        "Polymarket market not found": 1
+      },
+      "live": {
+        "pairs": 860,
+        "live_quotes": 278,
+        "live_break_before_fees": 6,
+        "live_edge_after_fees": 2,
+        "live_edge_after_books": 1,
+        "last_trade_prices": 275,
+        "last_trade_edge_after_fees": 66,
+        "fee_quotes_checked": 8,
+        "fee_quote_edge": 0,
+        "not_priced": {
+          "no Predict.fun trades yet": 254,
+          "no live quotes for Hyperliquid yet": 53
+        }
+      },
+      "recent": {
+        "pairs": 860,
+        "pairs_with_overlap": 382,
+        "minutes": 2068,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.02,
+        "max_abs_gap": 0.47,
+        "share_wide": 0.1746,
+        "by_venues": {
+          "Kalshi\u2013Polymarket": {
+            "pairs": 278,
+            "pairs_with_overlap": 160,
+            "minutes": 1020,
+            "median_abs_gap": 0.01,
+            "p90_abs_gap": 0.02,
+            "max_abs_gap": 0.1592,
+            "share_wide": 0.2206
+          },
+          "Kalshi\u2013Predict.fun": {
+            "pairs": 113,
+            "pairs_with_overlap": 62,
+            "minutes": 311,
+            "median_abs_gap": 0.01,
+            "p90_abs_gap": 0.02,
+            "max_abs_gap": 0.23,
+            "share_wide": 0.2219
+          },
+          "Polymarket\u2013Predict.fun": {
+            "pairs": 416,
+            "pairs_with_overlap": 122,
+            "minutes": 516,
+            "median_abs_gap": 0.01,
+            "p90_abs_gap": 0.02,
+            "max_abs_gap": 0.47,
+            "share_wide": 0.1124
+          },
+          "Predict.fun\u2013Hyperliquid": {
+            "pairs": 53,
+            "pairs_with_overlap": 38,
+            "minutes": 221,
+            "median_abs_gap": 0.0068,
+            "p90_abs_gap": 0.0136,
+            "max_abs_gap": 0.0455,
+            "share_wide": 0.0407
+          }
+        },
+        "widest": [
+          {
+            "relation_id": "kairos:kalshi:KXCS2GAME-26DEC221300AUNKSOLO-SOLO:predictfun:5490389",
+            "venues": "Kalshi\u2013Predict.fun",
+            "market_a": "Team Solo wins",
+            "market_b": "Counter-Strike: Team Solo vs Team Aunkere (BO3) - BetBoom Streamers Battle Playoffs",
+            "start": null,
+            "minutes": 3,
+            "median_abs_gap": 0.06,
+            "p90_abs_gap": 0.15,
+            "max_abs_gap": 0.15,
+            "share_wide": 0.6667,
+            "problem": null,
+            "division": "Sports"
+          },
+          {
+            "relation_id": "kairos:polymarket:7850884:predictfun:5280989",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+            "market_b": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+            "start": null,
+            "minutes": 7,
+            "median_abs_gap": 0.05,
+            "p90_abs_gap": 0.15,
+            "max_abs_gap": 0.15,
+            "share_wide": 1.0,
+            "problem": null,
+            "division": "Sports"
+          },
+          {
+            "relation_id": "kairos:KXCS2GAME-26DEC221300AUNKSOLO-SOLO:7983383",
+            "venues": "Kalshi\u2013Polymarket",
+            "market_a": "Team Solo wins",
+            "market_b": "Counter-Strike: Team Solo vs Team Aunkere (BO3) - BetBoom Streamers Battle Playoffs",
+            "start": null,
+            "minutes": 4,
+            "median_abs_gap": 0.02,
+            "p90_abs_gap": 0.11,
+            "max_abs_gap": 0.11,
+            "share_wide": 0.75,
+            "problem": null,
+            "division": "Sports"
+          }
+        ]
+      },
+      "activity": {
+        "pairs": 40,
+        "venues": {
+          "Kalshi": {
+            "markets": 23,
+            "traded": 20,
+            "median_volume_usd": 1995.55,
+            "volume_usd": 324949.19
+          },
+          "Polymarket": {
+            "markets": 30,
+            "traded": 23,
+            "median_volume_usd": 514.72,
+            "volume_usd": 652857.06
+          },
+          "Predict.fun": {
+            "markets": 25,
+            "traded": 14,
+            "median_volume_usd": 291.85,
+            "volume_usd": 11561.66
+          },
+          "Hyperliquid": {
+            "markets": 2,
+            "traded": 2,
+            "median_volume_usd": 5636.03,
+            "volume_usd": 11272.06
+          }
+        }
+      },
+      "settlement": {
+        "checked": 4416,
+        "settled": 4398,
+        "pending": 18,
+        "agree": 4312,
+        "disagree": 86,
+        "agreement_rate": 0.9804
+      }
+    },
+    "crypto": {
+      "name": "Crypto",
+      "listed": 1231,
+      "aligned": 1231,
+      "by_venues": {
+        "Polymarket\u2013Predict.fun": {
+          "listed": 1231,
+          "aligned": 1231
+        }
+      },
+      "rejected": {},
+      "live": {
+        "pairs": 1231,
+        "live_quotes": 0,
+        "live_break_before_fees": 0,
+        "live_edge_after_fees": 0,
+        "live_edge_after_books": 0,
+        "last_trade_prices": 347,
+        "last_trade_edge_after_fees": 185,
+        "fee_quotes_checked": 5,
+        "fee_quote_edge": 0,
+        "not_priced": {
+          "no Predict.fun trades yet": 881,
+          "polymarket market not found": 3
+        }
+      },
+      "recent": {
+        "pairs": 1231,
+        "pairs_with_overlap": 26,
+        "minutes": 68,
+        "median_abs_gap": 0.02,
+        "p90_abs_gap": 0.0677,
+        "max_abs_gap": 0.98,
+        "share_wide": 0.5735,
+        "by_venues": {
+          "Polymarket\u2013Predict.fun": {
+            "pairs": 1231,
+            "pairs_with_overlap": 26,
+            "minutes": 68,
+            "median_abs_gap": 0.02,
+            "p90_abs_gap": 0.0677,
+            "max_abs_gap": 0.98,
+            "share_wide": 0.5735
+          }
+        },
+        "widest": [
+          {
+            "relation_id": "kairos:polymarket:7494893:predictfun:4983326",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Bitcoin dip to $40,000 in December?",
+            "market_b": "Will Bitcoin dip to $40,000 in December?",
+            "start": null,
+            "minutes": 3,
+            "median_abs_gap": 0.041,
+            "p90_abs_gap": 0.0587,
+            "max_abs_gap": 0.0587,
+            "share_wide": 1.0,
+            "problem": null,
+            "division": "Crypto"
+          },
+          {
+            "relation_id": "kairos:polymarket:2491285:predictfun:1306240",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Base FDV above $1B one day after launch?",
+            "market_b": "Base FDV above $1B one day after launch?",
+            "start": null,
+            "minutes": 3,
+            "median_abs_gap": 0.0344,
+            "p90_abs_gap": 0.1122,
+            "max_abs_gap": 0.1122,
+            "share_wide": 1.0,
+            "problem": null,
+            "division": "Crypto"
+          },
+          {
+            "relation_id": "kairos:polymarket:690683:predictfun:4610301",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Variational launch a token by December 31, 2026?",
+            "market_b": "Will Variational launch a token by December 31, 2026?",
+            "start": null,
+            "minutes": 13,
+            "median_abs_gap": 0.031,
+            "p90_abs_gap": 0.0677,
+            "max_abs_gap": 0.1114,
+            "share_wide": 0.6154,
+            "problem": null,
+            "division": "Crypto"
+          }
+        ]
+      },
+      "activity": {
+        "pairs": 40,
+        "venues": {
+          "Polymarket": {
+            "markets": 40,
+            "traded": 5,
+            "median_volume_usd": 304.03,
+            "volume_usd": 7878.71
+          },
+          "Predict.fun": {
+            "markets": 40,
+            "traded": 4,
+            "median_volume_usd": 128.88,
+            "volume_usd": 1023.93
+          }
+        }
+      },
+      "settlement": {
+        "checked": 5850,
+        "settled": 5850,
+        "pending": 0,
+        "agree": 5101,
+        "disagree": 749,
+        "agreement_rate": 0.872
+      }
+    },
+    "economics": {
+      "name": "Economics & Finance",
+      "listed": 411,
+      "aligned": 365,
+      "by_venues": {
+        "Polymarket\u2013Predict.fun": {
+          "listed": 365,
+          "aligned": 365
+        },
+        "Kalshi\u2013Polymarket": {
+          "listed": 23,
+          "aligned": 0
+        },
+        "Kalshi\u2013Predict.fun": {
+          "listed": 23,
+          "aligned": 0
+        }
+      },
+      "rejected": {
+        "not a sports market; questions not compared": 46
+      },
+      "live": {
+        "pairs": 365,
+        "live_quotes": 0,
+        "live_break_before_fees": 0,
+        "live_edge_after_fees": 0,
+        "live_edge_after_books": 0,
+        "last_trade_prices": 227,
+        "last_trade_edge_after_fees": 165,
+        "fee_quotes_checked": 12,
+        "fee_quote_edge": 0,
+        "not_priced": {
+          "no Predict.fun trades yet": 138
+        }
+      },
+      "recent": {
+        "pairs": 365,
+        "pairs_with_overlap": 19,
+        "minutes": 45,
+        "median_abs_gap": 0.0096,
+        "p90_abs_gap": 0.0241,
+        "max_abs_gap": 0.12,
+        "share_wide": 0.2667,
+        "by_venues": {
+          "Polymarket\u2013Predict.fun": {
+            "pairs": 365,
+            "pairs_with_overlap": 19,
+            "minutes": 45,
+            "median_abs_gap": 0.0096,
+            "p90_abs_gap": 0.0241,
+            "max_abs_gap": 0.12,
+            "share_wide": 0.2667
+          }
+        },
+        "widest": [
+          {
+            "relation_id": "kairos:polymarket:5374008:predictfun:4959195",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Anthropic have a #1 AI model by December 31, 2026?",
+            "market_b": "Will Anthropic have a #1 AI model by December 31, 2026?",
+            "start": null,
+            "minutes": 5,
+            "median_abs_gap": 0.024,
+            "p90_abs_gap": 0.09,
+            "max_abs_gap": 0.09,
+            "share_wide": 1.0,
+            "problem": null,
+            "division": "Economics & Finance"
+          },
+          {
+            "relation_id": "kairos:polymarket:7287078:predictfun:4771786",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+            "market_b": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+            "start": null,
+            "minutes": 4,
+            "median_abs_gap": 0.02,
+            "p90_abs_gap": 0.03,
+            "max_abs_gap": 0.03,
+            "share_wide": 0.75,
+            "problem": null,
+            "division": "Economics & Finance"
+          },
+          {
+            "relation_id": "kairos:polymarket:2299953:predictfun:361071",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?",
+            "market_b": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?",
+            "start": null,
+            "minutes": 5,
+            "median_abs_gap": 0.0145,
+            "p90_abs_gap": 0.0201,
+            "max_abs_gap": 0.0201,
+            "share_wide": 0.2,
+            "problem": null,
+            "division": "Economics & Finance"
+          }
+        ]
+      },
+      "activity": {
+        "pairs": 40,
+        "venues": {
+          "Polymarket": {
+            "markets": 40,
+            "traded": 14,
+            "median_volume_usd": 19.98,
+            "volume_usd": 74851.79
+          },
+          "Predict.fun": {
+            "markets": 40,
+            "traded": 5,
+            "median_volume_usd": 43.43,
+            "volume_usd": 1476.09
+          }
+        }
+      },
+      "settlement": {
+        "checked": 212,
+        "settled": 212,
+        "pending": 0,
+        "agree": 206,
+        "disagree": 6,
+        "agreement_rate": 0.9717
+      }
+    },
+    "tech": {
+      "name": "Tech & Science",
+      "listed": 682,
+      "aligned": 680,
+      "by_venues": {
+        "Polymarket\u2013Predict.fun": {
+          "listed": 680,
+          "aligned": 680
+        },
+        "Kalshi\u2013Polymarket": {
+          "listed": 1,
+          "aligned": 0
+        },
+        "Kalshi\u2013Predict.fun": {
+          "listed": 1,
+          "aligned": 0
+        }
+      },
+      "rejected": {
+        "not a sports market; questions not compared": 2
+      },
+      "live": {
+        "pairs": 680,
+        "live_quotes": 0,
+        "live_break_before_fees": 0,
+        "live_edge_after_fees": 0,
+        "live_edge_after_books": 0,
+        "last_trade_prices": 228,
+        "last_trade_edge_after_fees": 193,
+        "fee_quotes_checked": 6,
+        "fee_quote_edge": 0,
+        "not_priced": {
+          "no Predict.fun trades yet": 452
+        }
+      },
+      "recent": {
+        "pairs": 680,
+        "pairs_with_overlap": 44,
+        "minutes": 80,
+        "median_abs_gap": 0.02,
+        "p90_abs_gap": 0.08,
+        "max_abs_gap": 0.409,
+        "share_wide": 0.525,
+        "by_venues": {
+          "Polymarket\u2013Predict.fun": {
+            "pairs": 680,
+            "pairs_with_overlap": 44,
+            "minutes": 80,
+            "median_abs_gap": 0.02,
+            "p90_abs_gap": 0.08,
+            "max_abs_gap": 0.409,
+            "share_wide": 0.525
+          }
+        },
+        "widest": [
+          {
+            "relation_id": "kairos:polymarket:2431414:predictfun:434686",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will OpenAI have the best AI model at the end of December 2026?",
+            "market_b": "Will OpenAI have the best AI model at the end of December 2026?",
+            "start": null,
+            "minutes": 6,
+            "median_abs_gap": 0.023,
+            "p90_abs_gap": 0.13,
+            "max_abs_gap": 0.13,
+            "share_wide": 0.6667,
+            "problem": null,
+            "division": "Tech & Science"
+          },
+          {
+            "relation_id": "kairos:polymarket:7278007:predictfun:4771828",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+            "market_b": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
+            "start": null,
+            "minutes": 4,
+            "median_abs_gap": 0.02,
+            "p90_abs_gap": 0.16,
+            "max_abs_gap": 0.16,
+            "share_wide": 0.75,
+            "problem": null,
+            "division": "Tech & Science"
+          },
+          {
+            "relation_id": "kairos:polymarket:7957877:predictfun:5435419",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will the highest temperature in Tokyo be 12\u00b0C on December 23?",
+            "market_b": "Will the highest temperature in Tokyo be 12\u00b0C on December 23?",
+            "start": null,
+            "minutes": 3,
+            "median_abs_gap": 0.02,
+            "p90_abs_gap": 0.02,
+            "max_abs_gap": 0.02,
+            "share_wide": 0.6667,
+            "problem": null,
+            "division": "Tech & Science"
+          }
+        ]
+      },
+      "activity": {
+        "pairs": 40,
+        "venues": {
+          "Polymarket": {
+            "markets": 40,
+            "traded": 31,
+            "median_volume_usd": 426.25,
+            "volume_usd": 64391.63
+          },
+          "Predict.fun": {
+            "markets": 40,
+            "traded": 5,
+            "median_volume_usd": 23.27,
+            "volume_usd": 140.2
+          }
+        }
+      },
+      "settlement": {
+        "checked": 1022,
+        "settled": 934,
+        "pending": 88,
+        "agree": 934,
+        "disagree": 0,
+        "agreement_rate": 1.0
+      }
+    },
+    "weather": {
+      "name": "Climate & Weather",
+      "listed": 0,
+      "aligned": 0,
+      "by_venues": {},
+      "rejected": {},
+      "live": {
+        "pairs": 0,
+        "live_quotes": 0,
+        "live_break_before_fees": 0,
+        "live_edge_after_fees": 0,
+        "live_edge_after_books": 0,
+        "last_trade_prices": 0,
+        "last_trade_edge_after_fees": 0,
+        "fee_quotes_checked": 0,
+        "fee_quote_edge": 0,
+        "not_priced": {}
+      },
+      "recent": {
+        "pairs": 0,
+        "pairs_with_overlap": 0,
+        "minutes": 0,
+        "median_abs_gap": null,
+        "p90_abs_gap": null,
+        "max_abs_gap": null,
+        "share_wide": null,
+        "by_venues": {},
+        "widest": []
+      },
+      "activity": {
+        "pairs": 0,
+        "venues": {}
+      },
+      "settlement": {
+        "checked": 0,
+        "settled": 0,
+        "pending": 0,
+        "agree": 0,
+        "disagree": 0,
+        "agreement_rate": null
+      }
+    },
+    "other": {
+      "name": "Other",
+      "listed": 307,
+      "aligned": 166,
+      "by_venues": {
+        "Polymarket\u2013Predict.fun": {
+          "listed": 166,
+          "aligned": 166
+        },
+        "Kalshi\u2013Polymarket": {
+          "listed": 74,
+          "aligned": 0
+        },
+        "Kalshi\u2013Predict.fun": {
+          "listed": 67,
+          "aligned": 0
+        }
+      },
+      "rejected": {
+        "not a sports market; questions not compared": 141
+      },
+      "live": {
+        "pairs": 166,
+        "live_quotes": 0,
+        "live_break_before_fees": 0,
+        "live_edge_after_fees": 0,
+        "live_edge_after_books": 0,
+        "last_trade_prices": 39,
+        "last_trade_edge_after_fees": 31,
+        "fee_quotes_checked": 6,
+        "fee_quote_edge": 1,
+        "not_priced": {
+          "no Predict.fun trades yet": 127
+        }
+      },
+      "recent": {
+        "pairs": 166,
+        "pairs_with_overlap": 6,
+        "minutes": 22,
+        "median_abs_gap": 0.002,
+        "p90_abs_gap": 0.017,
+        "max_abs_gap": 0.02,
+        "share_wide": 0.0909,
+        "by_venues": {
+          "Polymarket\u2013Predict.fun": {
+            "pairs": 166,
+            "pairs_with_overlap": 6,
+            "minutes": 22,
+            "median_abs_gap": 0.002,
+            "p90_abs_gap": 0.017,
+            "max_abs_gap": 0.02,
+            "share_wide": 0.0909
+          }
+        },
+        "widest": [
+          {
+            "relation_id": "kairos:polymarket:703258:predictfun:10909",
+            "venues": "Polymarket\u2013Predict.fun",
+            "market_a": "Will Jesus Christ return before 2027?",
+            "market_b": "Will Jesus Christ return before 2027?",
+            "start": null,
+            "minutes": 12,
+            "median_abs_gap": 0.001,
+            "p90_abs_gap": 0.002,
+            "max_abs_gap": 0.003,
+            "share_wide": 0.0,
+            "problem": null,
+            "division": "Other"
+          }
+        ]
+      },
+      "activity": {
+        "pairs": 40,
+        "venues": {
+          "Polymarket": {
+            "markets": 40,
+            "traded": 24,
+            "median_volume_usd": 171.82,
+            "volume_usd": 13292.73
+          },
+          "Predict.fun": {
+            "markets": 40,
+            "traded": 0,
+            "median_volume_usd": null,
+            "volume_usd": 0
+          }
+        }
+      },
+      "settlement": {
+        "checked": 23,
+        "settled": 23,
+        "pending": 0,
+        "agree": 23,
+        "disagree": 0,
+        "agreement_rate": 1.0
+      }
+    }
+  },
+  "other_categories": {
+    "Culture": 307,
+    "Entertainment": 140,
+    "Science and Technology": 1
+  },
+  "scan": {
+    "pairs": 3787,
+    "live_quotes": 278,
+    "live_break_before_fees": 6,
+    "live_edge_after_fees": 2,
+    "live_edge_after_books": 1,
+    "last_trade_prices": 1364,
+    "last_trade_edge_after_fees": 837,
+    "fee_quotes_checked": 50,
+    "fee_quote_edge": 1,
+    "not_priced": {
+      "no Predict.fun trades yet": 2089,
+      "no live quotes for Hyperliquid yet": 53,
+      "polymarket market not found": 3
+    },
+    "scanned_at": "2026-12-22T18:51:09+00:00",
+    "opportunities": [
+      {
+        "division": "Other",
+        "venues": "Polymarket\u2013Predict.fun",
+        "market_a": "Will Inde Navarrette win Best Supporting Actress at the 99th Academy Awards?",
+        "market_b": "Will Inde Navarrette win Best Actress at the 99th Academy Awards?",
+        "basket": "YES on A + NO on B",
+        "contracts": 100.0,
+        "net_edge": 2.18591,
+        "checked_with": "Kairos fee quotes",
+        "closes": "2027-07-01"
+      },
+      {
+        "division": "Sports",
+        "venues": "Kalshi\u2013Polymarket",
+        "market_a": "Miroslav Morozov wins",
+        "market_b": "M15 Antalya: Miroslav Morozov vs Arda Azkara",
+        "basket": "NO on A + YES on B",
+        "contracts": 0.04,
+        "net_edge": 0.0001,
+        "checked_with": "order books",
+        "closes": "2026-12-30"
+      }
+    ]
+  },
+  "around_start": {
+    "pairs": 393,
+    "pairs_with_overlap": 246,
+    "problems": {},
+    "minutes": 13326,
+    "median_abs_gap": 0.01,
+    "p90_abs_gap": 0.03,
+    "max_abs_gap": 0.38,
+    "share_wide": 0.2438,
+    "before_start": {
+      "minutes": 2318,
+      "median_abs_gap": 0.01,
+      "p90_abs_gap": 0.02,
+      "max_abs_gap": 0.3049,
+      "share_wide": 0.1368
+    },
+    "after_start": {
+      "minutes": 11008,
+      "median_abs_gap": 0.01,
+      "p90_abs_gap": 0.0366,
+      "max_abs_gap": 0.38,
+      "share_wide": 0.2664
+    },
+    "by_minutes_from_start": [
+      {
+        "from": -120,
+        "to": -90,
+        "minutes": 341,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.01,
+        "max_abs_gap": 0.06,
+        "share_wide": 0.0821
+      },
+      {
+        "from": -90,
+        "to": -60,
+        "minutes": 406,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.02,
+        "max_abs_gap": 0.0788,
+        "share_wide": 0.1379
+      },
+      {
+        "from": -60,
+        "to": -30,
+        "minutes": 595,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.02,
+        "max_abs_gap": 0.1606,
+        "share_wide": 0.1563
+      },
+      {
+        "from": -30,
+        "to": 0,
+        "minutes": 976,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.02,
+        "max_abs_gap": 0.3049,
+        "share_wide": 0.1434
+      },
+      {
+        "from": 0,
+        "to": 30,
+        "minutes": 1944,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.03,
+        "max_abs_gap": 0.25,
+        "share_wide": 0.2371
+      },
+      {
+        "from": 30,
+        "to": 60,
+        "minutes": 1992,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.0321,
+        "max_abs_gap": 0.2284,
+        "share_wide": 0.262
+      },
+      {
+        "from": 60,
+        "to": 90,
+        "minutes": 2145,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.03,
+        "max_abs_gap": 0.26,
+        "share_wide": 0.2448
+      },
+      {
+        "from": 90,
+        "to": 120,
+        "minutes": 2245,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.03,
+        "max_abs_gap": 0.232,
+        "share_wide": 0.2441
+      },
+      {
+        "from": 120,
+        "to": 150,
+        "minutes": 1331,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.03,
+        "max_abs_gap": 0.34,
+        "share_wide": 0.2652
+      },
+      {
+        "from": 150,
+        "to": 180,
+        "minutes": 761,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.05,
+        "max_abs_gap": 0.38,
+        "share_wide": 0.3601
+      },
+      {
+        "from": 180,
+        "to": 210,
+        "minutes": 417,
+        "median_abs_gap": 0.0108,
+        "p90_abs_gap": 0.07,
+        "max_abs_gap": 0.36,
+        "share_wide": 0.4388
+      },
+      {
+        "from": 210,
+        "to": 240,
+        "minutes": 173,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.07,
+        "max_abs_gap": 0.23,
+        "share_wide": 0.3815
+      }
+    ],
+    "widest": [
+      {
+        "relation_id": "kairos:polymarket:7968798:predictfun:5459394",
+        "venues": "Polymarket\u2013Predict.fun",
+        "market_a": "Dota 2: Eclipse vs V - Game 1 Winner",
+        "market_b": "Dota 2: Eclipse vs V - Game 1 Winner",
+        "start": "2026-12-22T12:10:00+00:00",
+        "minutes": 23,
+        "median_abs_gap": 0.0747,
+        "p90_abs_gap": 0.1266,
+        "max_abs_gap": 0.1686,
+        "share_wide": 0.8261,
+        "problem": null,
+        "division": "Sports"
+      },
+      {
+        "relation_id": "kairos:polymarket:7943285:predictfun:5408193",
+        "venues": "Polymarket\u2013Predict.fun",
+        "market_a": "Dota 2: Troll Division vs V - Game 1 Winner",
+        "market_b": "Dota 2: Troll Division vs V - Game 1 Winner",
+        "start": "2026-12-21T15:00:00+00:00",
+        "minutes": 13,
+        "median_abs_gap": 0.06,
+        "p90_abs_gap": 0.17,
+        "max_abs_gap": 0.1705,
+        "share_wide": 0.7692,
+        "problem": null,
+        "division": "Sports"
+      },
+      {
+        "relation_id": "kairos:polymarket:7906256:predictfun:5332722",
+        "venues": "Polymarket\u2013Predict.fun",
+        "market_a": "Valorant: Eternal Fire vs Pcific Esports - Map 1 Winner",
+        "market_b": "Valorant: Eternal Fire vs Pcific Esports - Map 1 Winner",
+        "start": "2026-12-21T17:30:00+00:00",
+        "minutes": 33,
+        "median_abs_gap": 0.0508,
+        "p90_abs_gap": 0.1512,
+        "max_abs_gap": 0.3049,
+        "share_wide": 0.7576,
+        "problem": null,
+        "division": "Sports"
+      },
+      {
+        "relation_id": "kairos:polymarket:7938360:predictfun:5398986",
+        "venues": "Polymarket\u2013Predict.fun",
+        "market_a": "Dota 2: Stariy Bog Club vs Recrent Club (BO3) - Winline Star Series Group A",
+        "market_b": "Dota 2: Stariy Bog Club vs Recrent Club (BO3) - Winline Star Series Group A",
+        "start": "2026-12-21T13:10:00+00:00",
+        "minutes": 13,
+        "median_abs_gap": 0.04,
+        "p90_abs_gap": 0.0901,
+        "max_abs_gap": 0.2201,
+        "share_wide": 0.6923,
+        "problem": null,
+        "division": "Sports"
+      },
+      {
+        "relation_id": "kairos:polymarket:7943291:predictfun:5408195",
+        "venues": "Polymarket\u2013Predict.fun",
+        "market_a": "Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit  Seed Stage Group A",
+        "market_b": "Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit Seed Stage Group A",
+        "start": "2026-12-21T18:00:00+00:00",
+        "minutes": 42,
+        "median_abs_gap": 0.04,
+        "p90_abs_gap": 0.0682,
+        "max_abs_gap": 0.09,
+        "share_wide": 0.9762,
+        "problem": null,
+        "division": "Sports"
+      }
+    ],
+    "wide_gap": 0.02,
+    "by_venues": {
+      "Kalshi\u2013Polymarket": {
+        "pairs": 103,
+        "pairs_with_overlap": 101,
+        "minutes": 8578,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.03,
+        "max_abs_gap": 0.25,
+        "share_wide": 0.2457
+      },
+      "Kalshi\u2013Predict.fun": {
+        "pairs": 88,
+        "pairs_with_overlap": 0,
+        "minutes": 0,
+        "median_abs_gap": null,
+        "p90_abs_gap": null,
+        "max_abs_gap": null,
+        "share_wide": null
+      },
+      "Polymarket\u2013Predict.fun": {
+        "pairs": 202,
+        "pairs_with_overlap": 145,
+        "minutes": 4748,
+        "median_abs_gap": 0.01,
+        "p90_abs_gap": 0.04,
+        "max_abs_gap": 0.38,
+        "share_wide": 0.2403
+      }
+    }
+  },
+  "settlement": {
+    "checked": 11526,
+    "settled": 11420,
+    "pending": 106,
+    "agree": 10579,
+    "disagree": 841,
+    "agreement_rate": 0.9264,
+    "mismatches": [
+      {
+        "relation_id": "kairos:kalshi:KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ:predictfun:4966939",
+        "relation": "same_event",
+        "venues": "kalshi + predictfun",
+        "market_a": "Leo Raquillet wins",
+        "market_b": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
+        "a_first_outcome_paid": 0.67,
+        "b_first_outcome_paid": 0.5,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:kalshi:KXATPCHALLENGERMATCH-26DEC03KRUVAS-KRU:predictfun:4959946",
+        "relation": "same_event",
+        "venues": "kalshi + predictfun",
+        "market_a": "Oleksii Krutykh wins",
+        "market_b": "Hersonissos 5: Oleksii Krutykh vs Alexander Vasilev",
+        "a_first_outcome_paid": 0.78,
+        "b_first_outcome_paid": 0.5,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:kalshi:KXATPCHALLENGERMATCH-26DEC04JARMEL-JAR:predictfun:4998577",
+        "relation": "same_event",
+        "venues": "kalshi + predictfun",
+        "market_a": "Nicolas Jarry wins",
+        "market_b": "Bogota 2: Nicolas Jarry vs Felipe Meligeni Alves",
+        "a_first_outcome_paid": 0.54,
+        "b_first_outcome_paid": 0.5,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:kalshi:KXCS2GAME-26DEC141400TRARIS-RIS:predictfun:5224930",
+        "relation": "same_event",
+        "venues": "kalshi + predictfun",
+        "market_a": "Rise Esports wins",
+        "market_b": "Counter-Strike: Rise Esports vs TravaMonaco (BO3) - CCT Europe Contenders #12 Playoffs",
+        "a_first_outcome_paid": 0.3,
+        "b_first_outcome_paid": 0.5,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:polymarket:7826944:predictfun:5258361",
+        "relation": "same_event",
+        "venues": "polymarket + predictfun",
+        "market_a": "Valorant: Pcific Esports vs Fire Flux Esports - Map 4 Winner",
+        "market_b": "Valorant: Pcific Esports vs Fire Flux Esports - Map 4 Winner",
+        "a_first_outcome_paid": 0.57,
+        "b_first_outcome_paid": 0.5,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:polymarket:7831373:predictfun:5262580",
+        "relation": "same_event",
+        "venues": "polymarket + predictfun",
+        "market_a": "Honor of Kings: FPT Polytechnic vs ONE Team - Game 4 Winner",
+        "market_b": "Honor of Kings: FPT Polytechnic vs ONE Team - Game 4 Winner",
+        "a_first_outcome_paid": 0.67,
+        "b_first_outcome_paid": 0.5,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:polymarket:7828566:predictfun:5134444",
+        "relation": "same_event",
+        "venues": "polymarket + predictfun",
+        "market_a": "Gold Up or Down - December 15, 8:30PM-8:45PM ET",
+        "market_b": "Gold Up or Down - December 15, 8:30PM-8:45PM ET",
+        "a_first_outcome_paid": 0.0,
+        "b_first_outcome_paid": 1.0,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:polymarket:7820677:predictfun:5252177",
+        "relation": "same_event",
+        "venues": "polymarket + predictfun",
+        "market_a": "Ethereum Up or Down - December 15, 1:45PM-1:50PM ET",
+        "market_b": "Ethereum Up or Down - December 15, 1:45PM-1:50PM ET",
+        "a_first_outcome_paid": 0.0,
+        "b_first_outcome_paid": 1.0,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:polymarket:7820669:predictfun:5252178",
+        "relation": "same_event",
+        "venues": "polymarket + predictfun",
+        "market_a": "Bitcoin Up or Down - December 15, 1:45PM-1:50PM ET",
+        "market_b": "Bitcoin Up or Down - December 15, 1:45PM-1:50PM ET",
+        "a_first_outcome_paid": 0.0,
+        "b_first_outcome_paid": 1.0,
+        "agrees": false
+      },
+      {
+        "relation_id": "kairos:polymarket:7820664:predictfun:5252180",
+        "relation": "same_event",
+        "venues": "polymarket + predictfun",
+        "market_a": "BNB Up or Down - December 15, 1:45PM-1:50PM ET",
+        "market_b": "BNB Up or Down - December 15, 1:45PM-1:50PM ET",
+        "a_first_outcome_paid": 0.0,
+        "b_first_outcome_paid": 1.0,
+        "agrees": false
+      }
+    ],
+    "by_division": {
+      "elections": {
+        "checked": 3,
+        "settled": 3,
+        "pending": 0,
+        "agree": 3,
+        "disagree": 0,
+        "agreement_rate": 1.0
+      },
+      "sports": {
+        "checked": 4416,
+        "settled": 4398,
+        "pending": 18,
+        "agree": 4312,
+        "disagree": 86,
+        "agreement_rate": 0.9804
+      },
+      "crypto": {
+        "checked": 5850,
+        "settled": 5850,
+        "pending": 0,
+        "agree": 5101,
+        "disagree": 749,
+        "agreement_rate": 0.872
+      },
+      "economics": {
+        "checked": 212,
+        "settled": 212,
+        "pending": 0,
+        "agree": 206,
+        "disagree": 6,
+        "agreement_rate": 0.9717
+      },
+      "tech": {
+        "checked": 1022,
+        "settled": 934,
+        "pending": 88,
+        "agree": 934,
+        "disagree": 0,
+        "agreement_rate": 1.0
+      },
+      "weather": {
+        "checked": 0,
+        "settled": 0,
+        "pending": 0,
+        "agree": 0,
+        "disagree": 0,
+        "agreement_rate": null
+      },
+      "other": {
+        "checked": 23,
+        "settled": 23,
+        "pending": 0,
+        "agree": 23,
+        "disagree": 0,
+        "agreement_rate": 1.0
+      }
+    },
+    "by_venue": {
+      "Kalshi": {
+        "asked": 1885,
+        "resolved": 1884
+      },
+      "Polymarket": {
+        "asked": 10956,
+        "resolved": 10852
+      },
+      "Predict.fun": {
+        "asked": 10210,
+        "resolved": 10110
+      },
+      "Hyperliquid": {
+        "asked": 1,
+        "resolved": 0
+      }
+    }
+  },
+  "notes": [
+    "No matched pairs in Climate & Weather.",
+    "Every Hyperliquid pair (248) is Sports.",
+    "799 pairs carry a different category on each side (165 of them point to different divisions); for example \"US national Bitcoin reserve before 2027?\" is Politics on Polymarket and Crypto on Predict.fun; \"Will the 10-year Treasury yield dip below 3.5% before 2027?\" is Politics on Polymarket and Finance on Predict.fun; \"Will Bloomberg IPO by December 31, 2026?\" is Tech on Polymarket and Finance on Predict.fun.",
+    "84 Kalshi\u2013Hyperliquid pairs are matched across different dates; for example \"NBA Regular Season: Oklahoma City Thunder v Detroit Pistons\" and \"Detroit wins\" (Kalshi 2026-12-22, Hyperliquid 2027-03-22).",
+    "84 Polymarket\u2013Hyperliquid pairs are matched across different dates; for example \"NBA Regular Season: Oklahoma City Thunder v Detroit Pistons\" and \"Pistons vs. Thunder\" (Polymarket 2026-12-22, Hyperliquid 2027-03-22).",
+    "2 Kalshi\u2013Polymarket pairs are matched across different start times; for example \"GPK Club wins\" and \"Dota 2: GPK Club vs Stariy Bog Club (BO3) - Winline Star Series Group A\" (Kalshi 2026-12-21 16:00Z, Polymarket 2026-12-23 16:00Z).",
+    "638 more pairs could not be confirmed automatically and were left out (see \"Not lined up\" above).",
+    "2,089 of 3,509 pairs with a Predict.fun side have no Predict.fun trades yet (no mark), so they cannot be priced.",
+    "No resolutions came back for Hyperliquid (1 markets whose events started 6 hours to 7 days before the report)."
+  ],
+  "archive_pairs": 167432,
+  "with_key": true,
+  "activity_sample": 40
+}
